@@ -1,0 +1,27 @@
+.navBar {
+  background-color: #15274e;
+  padding: 0 12px;
+  color: white;
+  display: flex;
+  justify-content:  space-between;
+  align-items: center;
+
+  div {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+
+  button {
+    background-color: white;
+    color: #15274e;
+    font-weight: 500;
+    font-size: medium;
+    padding: 5px 10px;
+  }
+
+  svg {
+    height: 2em;
+    width: 2em;
+  }
+}
